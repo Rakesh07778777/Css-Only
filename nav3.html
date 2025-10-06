@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qorex - 25+ App Icons</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #000;
+            color: #fff;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 1800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 48px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff, #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 60px;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .icon-card {
+            text-align: center;
+        }
+
+        .icon-wrapper {
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 15px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .icon-wrapper:hover {
+            transform: scale(1.1);
+        }
+
+        .icon-label {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.4);
+            letter-spacing: 1px;
+        }
+
+        /* Icon 1: Solid Cyan */
+        .icon-1 {
+            width: 140px;
+            height: 140px;
+            background: #00d4ff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        /* Icon 2: Black with Cyan Q */
+        .icon-2 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border: 3px solid #00d4ff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #00d4ff;
+        }
+
+        /* Icon 3: Gradient */
+        .icon-3 {
+            width: 140px;
+            height: 140px;
+            background: linear-gradient(135deg, #00d4ff, #0066ff);
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        /* Icon 4: Circle Logo */
+        .icon-4 {
+            width: 140px;
+            height: 140px;
+            background: #00d4ff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .icon-4 .q-ring {
+            width: 80px;
+            height: 80px;
+            border: 6px solid #000;
+            border-radius: 50%;
+            position: relative;
+        }
+        .icon-4 .q-tail {
+            width: 35px;
+            height: 6px;
+            background: #000;
+            position: absolute;
+            bottom: 12px;
+            right: 8px;
+            transform: rotate(-45deg);
+        }
+
+        /* Icon 5: White Background */
+        .icon-5 {
+            width: 140px;
+            height: 140px;
+            background: #fff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #00d4ff;
+        }
+
+        /* Icon 6: QX Solid */
+        .icon-6 {
+            width: 140px;
+            height: 140px;
+            background: #00d4ff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: #000;
+            letter-spacing: -4px;
+        }
+
+        /* Icon 7: Dark QX */
+        .icon-7 {
+            width: 140px;
+            height: 140px;
+            background: #1a1a1a;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: #00d4ff;
+            letter-spacing: -4px;
+        }
+
+        /* Icon 8: Hexagon Q */
+        .icon-8 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon-8 .hex {
+            width: 90px;
+            height: 104px;
+            background: #00d4ff;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        /* Icon 9: Circle */
+        .icon-9 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon-9 .circle {
+            width: 100px;
+            height: 100px;
+            background: #00d4ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        /* Icon 10: Outlined */
+        .icon-10 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border: 3px solid #00d4ff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: transparent;
+            -webkit-text-stroke: 3px #00d4ff;
+        }
+
+        /* Icon 11: Split Gradient */
+        .icon-11 {
+            width: 140px;
+            height: 140px;
+            background: linear-gradient(180deg, #00d4ff 0%, #000 100%);
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #fff;
+        }
+
+        /* Icon 12: Minimal Circle Logo */
+        .icon-12 {
+            width: 140px;
+            height: 140px;
+            background: #1a1a1a;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon-12 .ring {
+            width: 90px;
+            height: 90px;
+            border: 5px solid #00d4ff;
+            border-radius: 50%;
+            position: relative;
+        }
+        .icon-12 .tail {
+            width: 40px;
+            height: 5px;
+            background: #00d4ff;
+            position: absolute;
+            bottom: 14px;
+            right: 10px;
+            transform: rotate(-45deg);
+        }
+
+        /* Icon 13: QX White */
+        .icon-13 {
+            width: 140px;
+            height: 140px;
+            background: #fff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: #000;
+            letter-spacing: -4px;
+        }
+
+        /* Icon 14: Neon */
+        .icon-14 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #00d4ff;
+            text-shadow: 0 0 30px #00d4ff;
+        }
+
+        /* Icon 15: Dual Tone */
+        .icon-15 {
+            width: 140px;
+            height: 140px;
+            background: linear-gradient(45deg, #00d4ff 50%, #000 50%);
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        /* Icon 16: Rounded Square */
+        .icon-16 {
+            width: 140px;
+            height: 140px;
+            background: #00d4ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        /* Icon 17: QX Gradient */
+        .icon-17 {
+            width: 140px;
+            height: 140px;
+            background: linear-gradient(135deg, #00d4ff, #7000ff);
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: #000;
+            letter-spacing: -4px;
+        }
+
+        /* Icon 18: Minimal Q */
+        .icon-18 {
+            width: 140px;
+            height: 140px;
+            background: #fff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon-18 .ring {
+            width: 90px;
+            height: 90px;
+            border: 6px solid #000;
+            border-radius: 50%;
+            position: relative;
+        }
+        .icon-18 .tail {
+            width: 40px;
+            height: 6px;
+            background: #000;
+            position: absolute;
+            bottom: 14px;
+            right: 10px;
+            transform: rotate(-45deg);
+        }
+
+        /* Icon 19: Glossy */
+        .icon-19 {
+            width: 140px;
+            height: 140px;
+            background: linear-gradient(135deg, #00e5ff 0%, #00a0cc 100%);
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #000;
+            box-shadow: inset 0 -20px 40px rgba(0,0,0,0.2);
+        }
+
+        /* Icon 20: Inverted QX */
+        .icon-20 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border: 3px solid #00d4ff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: #00d4ff;
+            letter-spacing: -4px;
+        }
+
+        /* Icon 21: Square in Square */
+        .icon-21 {
+            width: 140px;
+            height: 140px;
+            background: #00d4ff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon-21 .inner {
+            width: 90px;
+            height: 90px;
+            background: #000;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: #00d4ff;
+        }
+
+        /* Icon 22: QX Box */
+        .icon-22 {
+            width: 140px;
+            height: 140px;
+            background: #fff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon-22 .box {
+            padding: 20px 24px;
+            background: #00d4ff;
+            border-radius: 16px;
+            font-size: 40px;
+            font-weight: 900;
+            color: #000;
+            letter-spacing: -2px;
+        }
+
+        /* Icon 23: Depth */
+        .icon-23 {
+            width: 140px;
+            height: 140px;
+            background: #1a1a1a;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            font-weight: 900;
+            color: #00d4ff;
+            text-shadow: 4px 4px 0 rgba(0, 212, 255, 0.3);
+        }
+
+        /* Icon 24: Pill */
+        .icon-24 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon-24 .pill {
+            padding: 18px 32px;
+            background: #00d4ff;
+            border-radius: 50px;
+            font-size: 44px;
+            font-weight: 900;
+            color: #000;
+            letter-spacing: -2px;
+        }
+
+        /* Icon 25: Corner Accent */
+        .icon-25 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            font-size: 72px;
+            font-weight: 900;
+            color: #fff;
+        }
+        .icon-25::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40px;
+            height: 40px;
+            background: #00d4ff;
+            border-radius: 0 32px 0 20px;
+        }
+
+        /* Icon 26: QX Outlined */
+        .icon-26 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: transparent;
+            -webkit-text-stroke: 3px #00d4ff;
+            letter-spacing: -4px;
+        }
+
+        /* Icon 27: Glow QX */
+        .icon-27 {
+            width: 140px;
+            height: 140px;
+            background: #000;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            color: #00d4ff;
+            letter-spacing: -4px;
+            text-shadow: 0 0 40px rgba(0, 212, 255, 0.8);
+        }
+
+        /* Icon 28: Split QX */
+        .icon-28 {
+            width: 140px;
+            height: 140px;
+            background: #00d4ff;
+            border-radius: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            font-weight: 900;
+            letter-spacing: -4px;
+        }
+        .icon-28 .q {
+            color: #000;
+        }
+        .icon-28 .x {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>QOREX APP ICONS</h1>
+        <div class="subtitle">28 VARIATIONS — Q & QX STYLES</div>
+
+        <div class="grid">
+            <!-- Icon 1 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-1">Q</div>
+                </div>
+                <div class="icon-label">01 — SOLID CYAN</div>
+            </div>
+
+            <!-- Icon 2 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-2">Q</div>
+                </div>
+                <div class="icon-label">02 — OUTLINED</div>
+            </div>
+
+            <!-- Icon 3 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-3">Q</div>
+                </div>
+                <div class="icon-label">03 — GRADIENT</div>
+            </div>
+
+            <!-- Icon 4 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-4">
+                        <div class="q-ring">
+                            <div class="q-tail"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="icon-label">04 — CIRCLE LOGO</div>
+            </div>
+
+            <!-- Icon 5 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-5">Q</div>
+                </div>
+                <div class="icon-label">05 — WHITE BG</div>
+            </div>
+
+            <!-- Icon 6 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-6">QX</div>
+                </div>
+                <div class="icon-label">06 — QX SOLID</div>
+            </div>
+
+            <!-- Icon 7 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-7">QX</div>
+                </div>
+                <div class="icon-label">07 — QX DARK</div>
+            </div>
+
+            <!-- Icon 8 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-8">
+                        <div class="hex">Q</div>
+                    </div>
+                </div>
+                <div class="icon-label">08 — HEXAGON</div>
+            </div>
+
+            <!-- Icon 9 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-9">
+                        <div class="circle">Q</div>
+                    </div>
+                </div>
+                <div class="icon-label">09 — CIRCLE</div>
+            </div>
+
+            <!-- Icon 10 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-10">Q</div>
+                </div>
+                <div class="icon-label">10 — STROKE</div>
+            </div>
+
+            <!-- Icon 11 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-11">Q</div>
+                </div>
+                <div class="icon-label">11 — FADE</div>
+            </div>
+
+            <!-- Icon 12 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-12">
+                        <div class="ring">
+                            <div class="tail"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="icon-label">12 — MINIMAL</div>
+            </div>
+
+            <!-- Icon 13 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-13">QX</div>
+                </div>
+                <div class="icon-label">13 — QX WHITE</div>
+            </div>
+
+            <!-- Icon 14 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-14">Q</div>
+                </div>
+                <div class="icon-label">14 — NEON</div>
+            </div>
+
+            <!-- Icon 15 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-15">Q</div>
+                </div>
+                <div class="icon-label">15 — DUAL TONE</div>
+            </div>
+
+            <!-- Icon 16 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-16">Q</div>
+                </div>
+                <div class="icon-label">16 — FULL CIRCLE</div>
+            </div>
+
+            <!-- Icon 17 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-17">QX</div>
+                </div>
+                <div class="icon-label">17 — QX PURPLE</div>
+            </div>
+
+            <!-- Icon 18 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-18">
+                        <div class="ring">
+                            <div class="tail"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="icon-label">18 — WHITE LOGO</div>
+            </div>
+
+            <!-- Icon 19 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-19">Q</div>
+                </div>
+                <div class="icon-label">19 — GLOSSY</div>
+            </div>
+
+            <!-- Icon 20 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-20">QX</div>
+                </div>
+                <div class="icon-label">20 — QX FRAMED</div>
+            </div>
+
+            <!-- Icon 21 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-21">
+                        <div class="inner">Q</div>
+                    </div>
+                </div>
+                <div class="icon-label">21 — LAYERED</div>
+            </div>
+
+            <!-- Icon 22 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-22">
+                        <div class="box">QX</div>
+                    </div>
+                </div>
+                <div class="icon-label">22 — QX BOX</div>
+            </div>
+
+            <!-- Icon 23 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-23">Q</div>
+                </div>
+                <div class="icon-label">23 — DEPTH</div>
+            </div>
+
+            <!-- Icon 24 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-24">
+                        <div class="pill">QX</div>
+                    </div>
+                </div>
+                <div class="icon-label">24 — QX PILL</div>
+            </div>
+
+            <!-- Icon 25 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-25">Q</div>
+                </div>
+                <div class="icon-label">25 — ACCENT</div>
+            </div>
+
+            <!-- Icon 26 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-26">QX</div>
+                </div>
+                <div class="icon-label">26 — QX OUTLINE</div>
+            </div>
+
+            <!-- Icon 27 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-27">QX</div>
+                </div>
+                <div class="icon-label">27 — QX GLOW</div>
+            </div>
+
+            <!-- Icon 28 -->
+            <div class="icon-card">
+                <div class="icon-wrapper">
+                    <div class="icon-28">
+                        <span class="q">Q</span><span class="x">X</span>
+                    </div>
+                </div>
+                <div class="icon-label">28 — QX SPLIT</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

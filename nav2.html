@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qorex - 20+ Logo Variations</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #000;
+            color: #fff;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 48px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff, #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 60px;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .logo-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 50px 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            min-height: 280px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-card:hover {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(0, 212, 255, 0.3);
+            transform: translateY(-5px);
+        }
+
+        .logo-num {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.3);
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+        }
+
+        /* Logo 1: Classic */
+        .logo-1 {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .logo-1 .icon {
+            width: 60px;
+            height: 60px;
+            border: 5px solid #00d4ff;
+            border-radius: 50%;
+            position: relative;
+        }
+        .logo-1 .tail {
+            width: 26px;
+            height: 5px;
+            background: #00d4ff;
+            position: absolute;
+            bottom: 9px;
+            right: 6px;
+            transform: rotate(-45deg);
+        }
+        .logo-1 .text {
+            font-size: 42px;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        /* Logo 2: Solid App Icon */
+        .logo-2 {
+            width: 100px;
+            height: 100px;
+            background: #00d4ff;
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        /* Logo 3: Minimal Text */
+        .logo-3 {
+            font-size: 52px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 8px;
+        }
+        .logo-3 .q {
+            color: #00d4ff;
+        }
+
+        /* Logo 4: Underline */
+        .logo-4 {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .logo-4 .text {
+            font-size: 44px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 4px;
+        }
+        .logo-4 .line {
+            width: 80px;
+            height: 4px;
+            background: #00d4ff;
+            margin: 0 auto;
+        }
+
+        /* Logo 5: Square Icon */
+        .logo-5 {
+            width: 90px;
+            height: 90px;
+            border: 5px solid #00d4ff;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            font-weight: 900;
+            color: #00d4ff;
+        }
+
+        /* Logo 6: Stacked */
+        .logo-6 {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+        .logo-6 .icon {
+            width: 50px;
+            height: 50px;
+            border: 4px solid #00d4ff;
+            border-radius: 50%;
+            position: relative;
+        }
+        .logo-6 .tail {
+            width: 22px;
+            height: 4px;
+            background: #00d4ff;
+            position: absolute;
+            bottom: 8px;
+            right: 5px;
+            transform: rotate(-45deg);
+        }
+        .logo-6 .text {
+            font-size: 28px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 3px;
+        }
+
+        /* Logo 7: Gradient Text */
+        .logo-7 {
+            font-size: 56px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #00d4ff, #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 2px;
+        }
+
+        /* Logo 8: Circle Badge */
+        .logo-8 {
+            width: 110px;
+            height: 110px;
+            border: 3px solid #00d4ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: 700;
+            color: #00d4ff;
+            letter-spacing: 2px;
+        }
+
+        /* Logo 9: Capsule */
+        .logo-9 {
+            padding: 20px 40px;
+            background: #00d4ff;
+            border-radius: 50px;
+            font-size: 36px;
+            font-weight: 700;
+            color: #000;
+            letter-spacing: 2px;
+        }
+
+        /* Logo 10: Outline */
+        .logo-10 {
+            font-size: 52px;
+            font-weight: 700;
+            color: transparent;
+            -webkit-text-stroke: 2px #00d4ff;
+            letter-spacing: 4px;
+        }
+
+        /* Logo 11: Dot */
+        .logo-11 {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 48px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 2px;
+        }
+        .logo-11 .dot {
+            width: 12px;
+            height: 12px;
+            background: #00d4ff;
+            border-radius: 50%;
+        }
+
+        /* Logo 12: Monospace */
+        .logo-12 {
+            font-family: 'Courier New', monospace;
+            font-size: 40px;
+            font-weight: 700;
+            color: #00d4ff;
+            letter-spacing: 6px;
+        }
+
+        /* Logo 13: Split Color */
+        .logo-13 {
+            font-size: 52px;
+            font-weight: 700;
+            letter-spacing: 4px;
+        }
+        .logo-13 .q {
+            color: #00d4ff;
+        }
+        .logo-13 .rest {
+            color: #fff;
+        }
+
+        /* Logo 14: Box */
+        .logo-14 {
+            padding: 25px 35px;
+            border: 3px solid #00d4ff;
+            border-radius: 16px;
+            font-size: 40px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 4px;
+        }
+
+        /* Logo 15: Compact */
+        .logo-15 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-15 .icon {
+            width: 40px;
+            height: 40px;
+            background: #00d4ff;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 900;
+            color: #000;
+        }
+        .logo-15 .text {
+            font-size: 32px;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        /* Logo 16: Italic */
+        .logo-16 {
+            font-size: 52px;
+            font-weight: 700;
+            font-style: italic;
+            color: #00d4ff;
+            letter-spacing: 2px;
+        }
+
+        /* Logo 17: Hex */
+        .logo-17 {
+            width: 100px;
+            height: 115px;
+            background: #00d4ff;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        /* Logo 18: Vertical */
+        .logo-18 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 16px;
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+        }
+
+        /* Logo 19: Glow */
+        .logo-19 {
+            font-size: 52px;
+            font-weight: 700;
+            color: #00d4ff;
+            letter-spacing: 4px;
+            text-shadow: 0 0 30px rgba(0, 212, 255, 0.8);
+        }
+
+        /* Logo 20: Minimal Icon */
+        .logo-20 {
+            width: 80px;
+            height: 80px;
+            border: 4px solid #00d4ff;
+            border-radius: 50%;
+            position: relative;
+        }
+        .logo-20 .tail {
+            width: 35px;
+            height: 4px;
+            background: #00d4ff;
+            position: absolute;
+            bottom: 12px;
+            right: 8px;
+            transform: rotate(-45deg);
+        }
+
+        /* Logo 21: Fat */
+        .logo-21 {
+            font-size: 56px;
+            font-weight: 900;
+            color: #fff;
+            letter-spacing: 0;
+        }
+        .logo-21 .q {
+            color: #00d4ff;
+        }
+
+        /* Logo 22: Thin */
+        .logo-22 {
+            font-size: 56px;
+            font-weight: 300;
+            color: #fff;
+            letter-spacing: 12px;
+        }
+
+        /* Logo 23: Double Line */
+        .logo-23 {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .logo-23 .text {
+            font-size: 44px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 4px;
+        }
+        .logo-23 .lines {
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+        }
+        .logo-23 .line {
+            width: 40px;
+            height: 3px;
+            background: #00d4ff;
+        }
+
+        /* Logo 24: Small Icon + Text */
+        .logo-24 {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-24 .icon {
+            width: 35px;
+            height: 35px;
+            border: 3px solid #00d4ff;
+            border-radius: 50%;
+            position: relative;
+        }
+        .logo-24 .tail {
+            width: 16px;
+            height: 3px;
+            background: #00d4ff;
+            position: absolute;
+            bottom: 6px;
+            right: 4px;
+            transform: rotate(-45deg);
+        }
+        .logo-24 .text {
+            font-size: 36px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 2px;
+        }
+
+        /* Logo 25: Rounded Square */
+        .logo-25 {
+            width: 100px;
+            height: 100px;
+            background: #00d4ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            font-weight: 900;
+            color: #000;
+        }
+
+        /* Color Palette */
+        .palette {
+            margin-top: 60px;
+            padding: 50px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .palette h2 {
+            font-size: 24px;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        .colors {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .color {
+            text-align: center;
+        }
+
+        .swatch {
+            width: 100px;
+            height: 100px;
+            border-radius: 16px;
+            margin-bottom: 10px;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .color-code {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.5);
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>QOREX</h1>
+        <div class="subtitle">25 LOGO VARIATIONS</div>
+
+        <div class="grid">
+            <!-- Logo 1 -->
+            <div class="logo-card">
+                <div class="logo-num">01 — CLASSIC</div>
+                <div class="logo-1">
+                    <div class="icon">
+                        <div class="tail"></div>
+                    </div>
+                    <div class="text">QOREX</div>
+                </div>
+            </div>
+
+            <!-- Logo 2 -->
+            <div class="logo-card">
+                <div class="logo-num">02 — APP ICON</div>
+                <div class="logo-2">Q</div>
+            </div>
+
+            <!-- Logo 3 -->
+            <div class="logo-card">
+                <div class="logo-num">03 — WORDMARK</div>
+                <div class="logo-3"><span class="q">Q</span>OREX</div>
+            </div>
+
+            <!-- Logo 4 -->
+            <div class="logo-card">
+                <div class="logo-num">04 — UNDERLINE</div>
+                <div class="logo-4">
+                    <div class="text">QOREX</div>
+                    <div class="line"></div>
+                </div>
+            </div>
+
+            <!-- Logo 5 -->
+            <div class="logo-card">
+                <div class="logo-num">05 — SQUARE</div>
+                <div class="logo-5">Q</div>
+            </div>
+
+            <!-- Logo 6 -->
+            <div class="logo-card">
+                <div class="logo-num">06 — STACKED</div>
+                <div class="logo-6">
+                    <div class="icon">
+                        <div class="tail"></div>
+                    </div>
+                    <div class="text">QOREX</div>
+                </div>
+            </div>
+
+            <!-- Logo 7 -->
+            <div class="logo-card">
+                <div class="logo-num">07 — GRADIENT</div>
+                <div class="logo-7">QOREX</div>
+            </div>
+
+            <!-- Logo 8 -->
+            <div class="logo-card">
+                <div class="logo-num">08 — BADGE</div>
+                <div class="logo-8">QOREX</div>
+            </div>
+
+            <!-- Logo 9 -->
+            <div class="logo-card">
+                <div class="logo-num">09 — CAPSULE</div>
+                <div class="logo-9">QOREX</div>
+            </div>
+
+            <!-- Logo 10 -->
+            <div class="logo-card">
+                <div class="logo-num">10 — OUTLINE</div>
+                <div class="logo-10">QOREX</div>
+            </div>
+
+            <!-- Logo 11 -->
+            <div class="logo-card">
+                <div class="logo-num">11 — DOT</div>
+                <div class="logo-11">
+                    <div class="dot"></div>
+                    QOREX
+                </div>
+            </div>
+
+            <!-- Logo 12 -->
+            <div class="logo-card">
+                <div class="logo-num">12 — MONO</div>
+                <div class="logo-12">QOREX</div>
+            </div>
+
+            <!-- Logo 13 -->
+            <div class="logo-card">
+                <div class="logo-num">13 — SPLIT</div>
+                <div class="logo-13">
+                    <span class="q">Q</span><span class="rest">OREX</span>
+                </div>
+            </div>
+
+            <!-- Logo 14 -->
+            <div class="logo-card">
+                <div class="logo-num">14 — BOXED</div>
+                <div class="logo-14">QOREX</div>
+            </div>
+
+            <!-- Logo 15 -->
+            <div class="logo-card">
+                <div class="logo-num">15 — COMPACT</div>
+                <div class="logo-15">
+                    <div class="icon">Q</div>
+                    <div class="text">OREX</div>
+                </div>
+            </div>
+
+            <!-- Logo 16 -->
+            <div class="logo-card">
+                <div class="logo-num">16 — ITALIC</div>
+                <div class="logo-16">QOREX</div>
+            </div>
+
+            <!-- Logo 17 -->
+            <div class="logo-card">
+                <div class="logo-num">17 — HEXAGON</div>
+                <div class="logo-17">Q</div>
+            </div>
+
+            <!-- Logo 18 -->
+            <div class="logo-card">
+                <div class="logo-num">18 — VERTICAL</div>
+                <div class="logo-18">QOREX</div>
+            </div>
+
+            <!-- Logo 19 -->
+            <div class="logo-card">
+                <div class="logo-num">19 — GLOW</div>
+                <div class="logo-19">QOREX</div>
+            </div>
+
+            <!-- Logo 20 -->
+            <div class="logo-card">
+                <div class="logo-num">20 — ICON ONLY</div>
+                <div class="logo-20">
+                    <div class="tail"></div>
+                </div>
+            </div>
+
+            <!-- Logo 21 -->
+            <div class="logo-card">
+                <div class="logo-num">21 — BOLD</div>
+                <div class="logo-21"><span class="q">Q</span>OREX</div>
+            </div>
+
+            <!-- Logo 22 -->
+            <div class="logo-card">
+                <div class="logo-num">22 — THIN</div>
+                <div class="logo-22">QOREX</div>
+            </div>
+
+            <!-- Logo 23 -->
+            <div class="logo-card">
+                <div class="logo-num">23 — DOUBLE</div>
+                <div class="logo-23">
+                    <div class="text">QOREX</div>
+                    <div class="lines">
+                        <div class="line"></div>
+                        <div class="line"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logo 24 -->
+            <div class="logo-card">
+                <div class="logo-num">24 — INLINE</div>
+                <div class="logo-24">
+                    <div class="icon">
+                        <div class="tail"></div>
+                    </div>
+                    <div class="text">QOREX</div>
+                </div>
+            </div>
+
+            <!-- Logo 25 -->
+            <div class="logo-card">
+                <div class="logo-num">25 — CIRCLE</div>
+                <div class="logo-25">Q</div>
+            </div>
+        </div>
+
+        <!-- Color Palette -->
+        <div class="palette">
+            <h2>BRAND COLORS</h2>
+            <div class="colors">
+                <div class="color">
+                    <div class="swatch" style="background: #00d4ff;"></div>
+                    <div class="color-code">#00d4ff</div>
+                </div>
+                <div class="color">
+                    <div class="swatch" style="background: #fff;"></div>
+                    <div class="color-code">#ffffff</div>
+                </div>
+                <div class="color">
+                    <div class="swatch" style="background: #000;"></div>
+                    <div class="color-code">#000000</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
